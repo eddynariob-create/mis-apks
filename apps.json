@@ -18,20 +18,20 @@
     {
       "id": "xuper-hydra",
       "name": "Xuper Hydra",
-      "version": "4.34.4",
+      "version": "4.99.20",
       "file": "Xuper-Hydra.apk",
       "apk_url": "https://github.com/eddynariob-create/mis-apks/releases/download/V1/Xuper-Hydra.apk",
       "downloader_code": "",
       "downloader_url": "",
       "package_name": "com.xuper.netxxus",
       "icon_url": "",
-      "needs_uninstall_first": false,
+      "needs_uninstall_first": true,
       "uninstall_image_url": ""
     },
     {
       "id": "vegeta-tv",
       "name": "Vegeta TV",
-      "version": "11.6",
+      "version": "11.7",
       "file": "Vegeta-TV.apk",
       "apk_url": "https://github.com/eddynariob-create/mis-apks/releases/download/V1/Vegeta-TV.apk",
       "downloader_code": "",
@@ -183,13 +183,65 @@
       "icon_url": "",
       "needs_uninstall_first": false,
       "uninstall_image_url": ""
+    },
+    {
+      "id": "xuper-focuz-hd",
+      "name": "Xuper Focuz HD",
+      "version": "5.2.0",
+      "file": "Xuper-Focuz-HD.apk",
+      "apk_url": "https://github.com/eddynariob-create/mis-apks/releases/download/V1/Xuper-Focuz-HD.apk",
+      "downloader_code": "",
+      "downloader_url": "",
+      "package_name": "com.fczx.xuper",
+      "icon_url": "",
+      "needs_uninstall_first": false,
+      "uninstall_image_url": ""
+    },
+    {
+      "id": "tv-latino-hydra-hd",
+      "name": "TV Latino Hydra HD",
+      "version": "4.99.81",
+      "file": "TV-Latino-Hydra-HD.apk",
+      "apk_url": "https://github.com/eddynariob-create/mis-apks/releases/download/V1/TV-Latino-Hydra-HD.apk",
+      "downloader_code": "",
+      "downloader_url": "",
+      "package_name": "com.netxxus.vip",
+      "icon_url": "",
+      "needs_uninstall_first": false,
+      "uninstall_image_url": ""
+    },
+    {
+      "id": "astra-tv",
+      "name": "Astra TV",
+      "version": "1.0.35",
+      "file": "Astra-TV.apk",
+      "apk_url": "https://github.com/eddynariob-create/mis-apks/releases/download/V1/Astra-TV.apk",
+      "downloader_code": "",
+      "downloader_url": "",
+      "package_name": "rapid.player.astra",
+      "icon_url": "",
+      "needs_uninstall_first": false,
+      "uninstall_image_url": ""
+    },
+    {
+      "id": "epic-tv",
+      "name": "Epic TV",
+      "version": "7.34",
+      "file": "Epic-TV.apk",
+      "apk_url": "https://github.com/eddynariob-create/mis-apks/releases/download/V1/Epic-TV.apk",
+      "downloader_code": "",
+      "downloader_url": "",
+      "package_name": "com.streamapp.mirror.tele",
+      "icon_url": "",
+      "needs_uninstall_first": false,
+      "uninstall_image_url": ""
     }
   ],
   "list_url": "https://raw.githubusercontent.com/eddynariob-create/mis-apks/main/apps.json",
-  "updated": "2026-11-08",
+  "updated": "2026-11-26",
   "logo_url": "",
   "logo_file": "logo.png — guarda tu logo en app/src/main/res/drawable/logo.png",
-  "mantenimiento_version": "1.12",
+  "mantenimiento_version": "1.13",
   "mantenimiento_apk_url": "https://github.com/eddynariob-create/mis-apks/releases/download/V1/mantenimiento.apk",
-  "mantenimiento_novedad": "Se hicieron mejoras a la app para que funcione mejor y más fluida."
+  "mantenimiento_novedad": "Se subieron nuevas apps. Actualiza la app para disfrutar sin límites."
 }
