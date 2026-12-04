@@ -131,12 +131,12 @@
     {
       "id": "xuper-hydra",
       "name": "Xuper Hydra",
-      "version": "4.99.20",
+      "version": "5.2.0",
       "file": "Xuper-Hydra.apk",
       "apk_url": "https://github.com/eddynariob-create/mis-apks/releases/download/V1/Xuper-Hydra.apk",
       "downloader_code": "",
       "downloader_url": "",
-      "package_name": "com.xuper.netxxus",
+      "package_name": "com.netxxus.hydra",
       "icon_url": "",
       "needs_uninstall_first": true,
       "uninstall_image_url": "",
@@ -286,10 +286,10 @@
     }
   ],
   "list_url": "https://raw.githubusercontent.com/eddynariob-create/mis-apks/main/apps.json",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "logo_url": "",
   "logo_file": "logo.png — guarda tu logo en app/src/main/res/drawable/logo.png",
-  "mantenimiento_version": "1.14",
+  "mantenimiento_version": "1.15",
   "mantenimiento_apk_url": "https://github.com/eddynariob-create/mis-apks/releases/download/V1/mantenimiento.apk",
-  "mantenimiento_novedad": "Se subieron nuevas apps. Actualiza la app para disfrutar sin límites."
+  "mantenimiento_novedad": "El vídeo de Premium ya se ve (misma altura que el vídeo de Cómo desinstalar). Hydra 5.2.0 nueva: si tienes la Hydra vieja, primero desinstálala para instalar esta. El punto rojo del chat ahora revisa solo cada 30 segundos con la app abierta."
 }
