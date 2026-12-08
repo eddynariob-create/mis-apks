@@ -1,6 +1,6 @@
 {
   "app": "mantenimiento",
-  "pin": "171184",
+  "pin": "e250b439e043d649ebf64d1415ccc1846505bd5333209f79b02822383fc739ef",
   "apps": [
     {
       "id": "tizen-tube",
@@ -19,7 +19,7 @@
     {
       "id": "wiwyxuper",
       "name": "WiwyXuper",
-      "version": "4.35.66",
+      "version": "4.35.67",
       "file": "Wiwy-Xuper.apk",
       "apk_url": "https://github.com/eddynariob-create/mis-apks/releases/download/V1/Wiwy-Xuper.apk",
       "downloader_code": "",
@@ -28,7 +28,8 @@
       "icon_url": "",
       "needs_uninstall_first": false,
       "uninstall_image_url": "",
-      "descripcion": "Todo el contenido de Xuper, más eventos deportivos."
+      "descripcion": "Todo el contenido de Xuper, más eventos deportivos.",
+      "versionCode": 43915
     },
     {
       "id": "vegeta-tv",
@@ -43,6 +44,21 @@
       "needs_uninstall_first": true,
       "uninstall_image_url": "",
       "descripcion": "Miles de películas y series en calidad 4K."
+    },
+    {
+      "id": "epic-tv",
+      "name": "Epic TV",
+      "version": "7.35",
+      "versionCode": 187,
+      "file": "Epic-TV.apk",
+      "apk_url": "https://github.com/eddynariob-create/mis-apks/releases/download/V1/Epic-TV.apk",
+      "downloader_code": "",
+      "downloader_url": "",
+      "package_name": "com.streamapp.mirror",
+      "icon_url": "",
+      "needs_uninstall_first": true,
+      "uninstall_image_url": "",
+      "descripcion": "Películas, series y canales en vivo."
     },
     {
       "id": "xuper-focuz",
@@ -71,20 +87,6 @@
       "needs_uninstall_first": true,
       "uninstall_image_url": "",
       "descripcion": "Solo películas, series y canales en vivo."
-    },
-    {
-      "id": "xuper-nf",
-      "name": "Xuper NF",
-      "version": "4.99.20",
-      "file": "Xuper-NF.apk",
-      "apk_url": "https://github.com/eddynariob-create/mis-apks/releases/download/V1/Xuper-NF.apk",
-      "downloader_code": "",
-      "downloader_url": "",
-      "package_name": "com.android.mgstvNF404",
-      "icon_url": "",
-      "needs_uninstall_first": true,
-      "uninstall_image_url": "",
-      "descripcion": "Películas y series, todo en un solo lugar."
     },
     {
       "id": "magma-lite",
@@ -129,34 +131,6 @@
       "descripcion": "Canales de TV en vivo de todo el mundo."
     },
     {
-      "id": "xuper-hydra",
-      "name": "Xuper Hydra",
-      "version": "5.2.0",
-      "file": "Xuper-Hydra.apk",
-      "apk_url": "https://github.com/eddynariob-create/mis-apks/releases/download/V1/Xuper-Hydra.apk",
-      "downloader_code": "",
-      "downloader_url": "",
-      "package_name": "com.netxxus.hydra",
-      "icon_url": "",
-      "needs_uninstall_first": true,
-      "uninstall_image_url": "",
-      "descripcion": "Miles de canales de TV en vivo."
-    },
-    {
-      "id": "xuper-hydra-2",
-      "name": "Xuper Hydra 2",
-      "version": "4.99.20",
-      "file": "Xuper-Hydra-2.apk",
-      "apk_url": "https://github.com/eddynariob-create/mis-apks/releases/download/V1/Xuper-Hydra-2.apk",
-      "downloader_code": "",
-      "downloader_url": "",
-      "package_name": "com.android.mgstv",
-      "icon_url": "",
-      "needs_uninstall_first": false,
-      "uninstall_image_url": "",
-      "descripcion": "Miles de canales de TV en vivo."
-    },
-    {
       "id": "nova",
       "name": "Nova",
       "version": "1.2.9",
@@ -199,97 +173,11 @@
       "descripcion": "Para ver contenido de México desde otro país."
     }
   ],
-  "premium_apps": [
-    {
-      "id": "movie-plus-4k",
-      "name": "Movie Plus 4K",
-      "version": "17.5",
-      "file": "Movie-Plus-4K.apk",
-      "apk_url": "https://github.com/eddynariob-create/mis-apks/releases/download/V1/Movie-Plus-4K.apk",
-      "downloader_code": "",
-      "downloader_url": "",
-      "package_name": "com.fczx.movp",
-      "icon_url": "",
-      "needs_uninstall_first": false,
-      "uninstall_image_url": "",
-      "descripcion": "Miles de películas y series en 4K, estrenos y clásicos."
-    },
-    {
-      "id": "tv-latino-hydra-hd",
-      "name": "TV Latino Hydra HD",
-      "version": "4.99.81",
-      "file": "Tele-Latino-HD.apk",
-      "apk_url": "https://github.com/eddynariob-create/mis-apks/releases/download/V1/Tele-Latino-HD.apk",
-      "downloader_code": "",
-      "downloader_url": "",
-      "package_name": "com.netxxus.vip",
-      "icon_url": "",
-      "needs_uninstall_first": false,
-      "uninstall_image_url": "",
-      "descripcion": "Películas y series en FHD, más de 11 mil canales en vivo."
-    },
-    {
-      "id": "xuper-focuz-hd",
-      "name": "Xuper Focuz HD",
-      "version": "5.2.0",
-      "file": "Xuper-Focuz-HD.apk",
-      "apk_url": "https://github.com/eddynariob-create/mis-apks/releases/download/V1/Xuper-Focuz-HD.apk",
-      "downloader_code": "",
-      "downloader_url": "",
-      "package_name": "com.fczx.xuper",
-      "icon_url": "",
-      "needs_uninstall_first": false,
-      "uninstall_image_url": "",
-      "descripcion": "Películas y series en alta definición."
-    },
-    {
-      "id": "epic-tv",
-      "name": "Epic TV",
-      "version": "7.34",
-      "file": "Epic-TV.apk",
-      "apk_url": "https://github.com/eddynariob-create/mis-apks/releases/download/V1/Epic-TV.apk",
-      "downloader_code": "",
-      "downloader_url": "",
-      "package_name": "com.streamapp.mirror.tele",
-      "icon_url": "",
-      "needs_uninstall_first": false,
-      "uninstall_image_url": "",
-      "descripcion": "Películas, series y canales en vivo."
-    },
-    {
-      "id": "fctv33",
-      "name": "FCTV33",
-      "version": "3.0.323",
-      "file": "FCTV33.apk",
-      "apk_url": "https://github.com/eddynariob-create/mis-apks/releases/download/V1/FCTV33.apk",
-      "downloader_code": "",
-      "downloader_url": "",
-      "package_name": "com.fctv77.app",
-      "icon_url": "",
-      "needs_uninstall_first": false,
-      "uninstall_image_url": "",
-      "descripcion": "Canales de TV en vivo."
-    },
-    {
-      "id": "bob-plus",
-      "name": "Juegos Retro",
-      "version": "1.22.2",
-      "file": "juegos.apk",
-      "apk_url": "https://github.com/eddynariob-create/mis-apks/releases/download/V1/juegos.apk",
-      "downloader_code": "",
-      "downloader_url": "",
-      "package_name": "com.retroarch.dev.release",
-      "icon_url": "",
-      "needs_uninstall_first": false,
-      "uninstall_image_url": "",
-      "descripcion": "Miles de juegos retro, necesario control 🎮 para jugar"
-    }
-  ],
   "list_url": "https://raw.githubusercontent.com/eddynariob-create/mis-apks/main/apps.json",
-  "updated": "2026-12-03",
+  "updated": "2026-12-07",
   "logo_url": "",
   "logo_file": "logo.png — guarda tu logo en app/src/main/res/drawable/logo.png",
-  "mantenimiento_version": "1.15",
+  "mantenimiento_version": "1.16",
   "mantenimiento_apk_url": "https://github.com/eddynariob-create/mis-apks/releases/download/V1/mantenimiento.apk",
-  "mantenimiento_novedad": "El vídeo de Premium ya se ve (misma altura que el vídeo de Cómo desinstalar). Hydra 5.2.0 nueva: si tienes la Hydra vieja, primero desinstálala para instalar esta. El punto rojo del chat ahora revisa solo cada 30 segundos con la app abierta."
+  "mantenimiento_novedad": "Se hicieron mejoras a la app para que funcione mejor y más fluida"
 }
