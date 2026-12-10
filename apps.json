@@ -19,7 +19,7 @@
     {
       "id": "wiwyxuper",
       "name": "WiwyXuper",
-      "version": "4.35.67",
+      "version": "4.35.81",
       "file": "Wiwy-Xuper.apk",
       "apk_url": "https://github.com/eddynariob-create/mis-apks/releases/download/V1/Wiwy-Xuper.apk",
       "downloader_code": "",
@@ -29,12 +29,12 @@
       "needs_uninstall_first": false,
       "uninstall_image_url": "",
       "descripcion": "Todo el contenido de Xuper, más eventos deportivos.",
-      "versionCode": 43915
+      "versionCode": 43932
     },
     {
       "id": "vegeta-tv",
       "name": "Vegeta TV",
-      "version": "11.9",
+      "version": "12.1",
       "file": "Vegeta-TV.apk",
       "apk_url": "https://github.com/eddynariob-create/mis-apks/releases/download/V1/Vegeta-TV.apk",
       "downloader_code": "",
@@ -43,7 +43,8 @@
       "icon_url": "",
       "needs_uninstall_first": true,
       "uninstall_image_url": "",
-      "descripcion": "Miles de películas y series en calidad 4K."
+      "descripcion": "Miles de películas y series en calidad 4K.",
+      "versionCode": 31
     },
     {
       "id": "epic-tv",
